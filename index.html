@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faisal Khan's Portfolio</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faisal Arslan Khan - UI/UX Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.main-header {
+  background-color: rgba(0, 0, 0, 0.9);
+  border-bottom: 1px solid var(--border-color);
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo img {
+  height: 40px;
+  width: auto;
+}
+.main-nav ul {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.main-nav a {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+}
+@media (max-width: 768px) {
+  .main-nav {
+    display: none; /* Simple hide for mobile, a hamburger menu would be better */
+  }
+}
+
+/* CSS for section section:hero */
+#hero {
+  padding-top: 120px;
+  padding-bottom: 120px;
+  overflow: hidden;
+}
+.hero-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.hero-text {
+  flex: 1;
+}
+.hero-text h1 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.hero-text h1 .name {
+  font-size: 52px;
+}
+.hero-role {
+  font-family: 'Poppins', sans-serif;
+  font-size: 62px;
+  font-weight: 700;
+  color: var(--primary-color);
+  line-height: 1.1;
+  margin-top: 16px;
+}
+.hero-stats {
+  display: flex;
+  gap: 16px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color-light);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+.stat-item img {
+  width: 16px;
+  height: 16px;
+}
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 32px;
+}
+.hero-image-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-image-container {
+  position: relative;
+  width: 510px;
+  height: 632px;
+}
+.hero-image-container img {
+  position: absolute;
+}
+.hero-bg-ellipse {
+  width: 508px;
+  height: 508px;
+  top: 124px;
+  left: 0;
+}
+.hero-person-img {
+  width: 420px;
+  height: 631px;
+  top: 0;
+  left: 48px;
+  object-fit: cover;
+}
+
+@media (max-width: 1024px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-stats, .hero-actions {
+    justify-content: center;
+  }
+  .hero-image-container {
+    margin-top: 40px;
+    transform: scale(0.8);
+  }
+}
+@media (max-width: 768px) {
+  #hero {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .hero-text h1 {
+    font-size: 36px;
+  }
+  .hero-text h1 .name {
+    font-size: 40px;
+  }
+  .hero-role {
+    font-size: 44px;
+  }
+  .hero-image-container {
+    transform: scale(0.7);
+    margin-top: 20px;
+  }
+}
+
+/* CSS for section section:services */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+.service-card {
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 32px;
+}
+.service-card img {
+  height: 40px;
+  margin-bottom: 24px;
+}
+.service-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+.service-card p {
+  font-size: 16px;
+  color: var(--text-secondary);
+}
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* CSS for section section:about */
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+.about-image-wrapper {
+  flex-basis: 40%;
+  position: relative;
+}
+.about-image-container {
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto;
+}
+.about-image-container img {
+  position: absolute;
+  object-fit: contain;
+}
+.about-bg-ellipse {
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+.about-person-img {
+  width: 83%;
+  height: 125%;
+  top: -12.5%;
+  left: 8.5%;
+  object-fit: cover;
+}
+.about-text {
+  flex-basis: 60%;
+}
+.about-text p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+.about-cv-button {
+  margin-top: 32px;
+  background: linear-gradient(180deg, #ffa566 0%, #da6100 100%);
+  padding: 15px 30px;
+  font-size: 20px;
+}
+.about-cv-button img {
+    width: 24px;
+    height: 24px;
+}
+.skills-banner {
+    margin-top: 80px;
+}
+.skills-banner img {
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .about-content {
+    flex-direction: column;
+  }
+  .about-text {
+    text-align: center;
+  }
+}
+
+/* CSS for section section:portfolio */
+.portfolio-filters {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+}
+.portfolio-filters .btn-secondary {
+    border-color: var(--border-color-light);
+    color: var(--text-primary);
+}
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+.portfolio-item {
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.portfolio-item img {
+  width: 100%;
+  aspect-ratio: 403 / 192;
+  object-fit: cover;
+}
+.portfolio-text {
+  padding: 24px;
+}
+.portfolio-text h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+@media (max-width: 1024px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* CSS for section section:experience */
+.experience-section {
+    background-color: var(--surface-color);
+}
+.experience-list {
+  max-width: 900px;
+  margin: 64px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.experience-item {
+  background-color: var(--background-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 32px;
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+.experience-icon {
+  background-color: var(--primary-color);
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+.experience-icon img {
+    width: 20px;
+    height: 20px;
+}
+.experience-details h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.company-date {
+  color: var(--primary-color);
+  margin-bottom: 16px;
+}
+.company-date .company {
+  font-weight: 700;
+  font-size: 18px;
+}
+.experience-details p {
+  line-height: 1.6;
+}
+@media (max-width: 768px) {
+    .experience-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+/* CSS for section section:certifications */
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 64px;
+}
+.certification-card {
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 32px;
+  text-align: center;
+}
+.certification-card img {
+  height: 50px;
+  margin: 0 auto 24px;
+}
+.certification-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+@media (max-width: 1024px) {
+  .certifications-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .certifications-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* CSS for section section:contact */
+.contact-section {
+    background-color: var(--surface-color);
+}
+.contact-form {
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.form-row {
+  display: flex;
+  gap: 24px;
+}
+.form-row input {
+  flex: 1;
+}
+.contact-form input, .contact-form textarea {
+  background-color: var(--background-color);
+  border: 1px solid var(--border-color-light);
+  border-radius: 8px;
+  padding: 16px;
+  color: var(--text-primary);
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+}
+.contact-form input::placeholder, .contact-form textarea::placeholder {
+  color: var(--text-muted);
+}
+.contact-form button {
+  align-self: center;
+  padding: 12px 40px;
+}
+@media (max-width: 768px) {
+    .form-row {
+        flex-direction: column;
+    }
+}
+
+/* CSS for section section:footer */
+.main-footer {
+  background-color: rgba(102, 102, 102, 0.3);
+  padding: 60px 0;
+  color: var(--text-secondary);
+}
+.footer-content {
+  text-align: center;
+}
+.footer-logo {
+  margin-bottom: 32px;
+}
+.footer-logo img {
+  height: 60px;
+  margin: 0 auto;
+}
+.footer-nav {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+  font-size: 18px;
+}
+.footer-contact-details {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.contact-item img {
+  width: 24px;
+  height: 24px;
+}
+.footer-divider {
+  border: none;
+  height: 1px;
+  background-color: #666666;
+  max-width: 768px;
+  margin: 40px auto;
+}
+.footer-credit {
+  font-size: 14px;
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header class="main-header">
+  <div class="container header-container">
+    <a href="#" class="logo">
+      <img src="images/6d55111282e19e26058ce7feb6dc06abcc718f38.png" alt="FSK Logo">
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#contact">Contact Me</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<section id="hero">
+  <div class="container hero-container">
+    <div class="hero-text">
+      <h1>Hi! I am<br><span class="name">Faisal Arslan Khan</span></h1>
+      <p class="hero-role">UI/UX Designer</p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <img src="images/1_13.svg" alt="Experience Icon">
+          <span>1+ Yrs Experience</span>
+        </div>
+        <div class="stat-item">
+          <img src="images/1_19.svg" alt="Projects Icon">
+          <span>30+ Project done</span>
+        </div>
+        <div class="stat-item">
+          <img src="images/1_25.svg" alt="Dribbble Icon">
+          <span>Dribbble Certified</span>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a href="Faisal Arslan Khan CV.pdf" class="btn btn-primary" download>
+  <img src="images/1_32.svg" alt="Resume Icon">
+  Resume
+</a>
+        <a href="#contact" class="btn btn-secondary">
+          <img src="images/1_37.svg" alt="Contact Icon">
+          Contact Us
+        </a>
+      </div>
+    </div>
+    <div class="hero-image-wrapper">
+      <!--merged image-->
+      <div class="hero-image-container">
+        <img src="images/1_42.svg" alt="Decorative background ellipse" class="hero-bg-ellipse">
+        <img src="images/8540571789bab0a433ed86428fd99f2d9258b7a3.png" alt="Faisal Arslan Khan" class="hero-person-img">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="services">
+  <div class="container">
+    <h2 class="section-title">Services</h2>
+    <p class="section-subtitle">I design eye-catching, user-friendly interfaces—specializing in mobile, web, branding and digital products.</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="images/1_54.svg" alt="Landing Page Icon">
+        <h3>Landing Page Design</h3>
+        <p>Converting landing pages that drive results</p>
+      </div>
+      <div class="service-card">
+        <img src="images/1_64.svg" alt="Mobile App Icon">
+        <h3>Mobile App UI Design</h3>
+        <p>Intuitive mobile experiences for iOS & Android</p>
+      </div>
+      <div class="service-card">
+        <img src="images/1_74.svg" alt="Website UI Icon">
+        <h3>Website UI Design</h3>
+        <p>Modern web interfaces that engage users</p>
+      </div>
+      <div class="service-card">
+        <img src="images/1_83.svg" alt="Graphic Design Icon">
+        <h3>Graphic Design</h3>
+        <p>Visual communication through creative graphics</p>
+      </div>
+      <div class="service-card">
+        <img src="images/1_93.svg" alt="Branding Icon">
+        <h3>Branding & Logo Design</h3>
+        <p>Brand identity that makes lasting impressions</p>
+      </div>
+      <div class="service-card">
+        <img src="images/1_103.svg" alt="SaaS Product Icon">
+        <h3>SaaS Product Design</h3>
+        <p>End-to-end product design solutions</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="about">
+  <div class="container">
+    <h2 class="section-title">About me</h2>
+    <p class="section-subtitle">Software Engineering student and UI/UX designer crafting clean, user-friendly digital experiences.</p>
+    <div class="about-content">
+      <div class="about-image-wrapper">
+        <!--merged image-->
+        <div class="about-image-container">
+          <img src="images/1_279.svg" alt="Decorative background ellipse" class="about-bg-ellipse">
+          <img src="images/8540571789bab0a433ed86428fd99f2d9258b7a3.png" alt="Faisal Arslan Khan" class="about-person-img">
+        </div>
+      </div>
+      <div class="about-text">
+        <p>A software engineering student, the emerging artisan of digital experience, explores the fusion of logic and creativity, shaping interactive realms that bridge function and form. With a designer’s eye and a coder’s precision, they craft seamless user journeys and compelling visual identities. Their tools: code, curves, color, and curiosity. Each click and command becomes a brushstroke, painting vibrant interfaces and responsive systems that echo human intent. From wireframes to polished products, every layer tells a story—one of intuition, innovation, and intent. In this boundless digital studio, they transform complex ideas into elegant designs, breathing life into static screens. Whether designing logos, architecting apps, or refining flows, they balance aesthetic harmony with engineering discipline. Debugging and prototyping are rituals of refinement, revealing clarity beneath complexity. In this realm of pixels and logic, they stand as a builder of meaning, translating vision into interactive reality. In this digital atelier.</p>
+        <a href="Faisal Arslan Khan CV.pdf" class="btn btn-primary" download>
+  <img src="images/1_32.svg" alt="Resume Icon">
+  Download CV
+</a>
+      </div>
+    </div>
+    <div class="skills-banner">
+        <img src="images/ffb1a6face0ee584987988d0ed5f9b78a3102f68.png" alt="Skills Banner">
+    </div>
+  </div>
+</section>
+<section id="portfolio">
+  <div class="container">
+    <h2 class="section-title">Work & Project Portfolio</h2>
+    <div class="portfolio-filters">
+      <button class="btn btn-primary">All</button>
+      <button class="btn btn-secondary">App Design</button>
+      <button class="btn btn-secondary">Web Design</button>
+      <button class="btn btn-secondary">Landing Pages</button>
+    </div>
+    <div class="portfolio-grid">
+      <div class="portfolio-item">
+        <img src="images/6b0f1d276f277078689875bd92505a4e391902fa.png" alt="Social Media App UI">
+        <div class="portfolio-text">
+          <h3>Social Media App UI</h3>
+          <p>Modern social platform interface</p>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="images/f7f44743cd531d1216f2d65a7efecbb27fc35ab6.png" alt="Careers Platform Dashboard">
+        <div class="portfolio-text">
+          <h3>Careers Platform Dashboard</h3>
+          <p>Professional job portal interface</p>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="images/8cec6d28cd991f999bf88b119f0fd701dff9d676.png" alt="E-commerce App Design">
+        <div class="portfolio-text">
+          <h3>E-commerce App Design</h3>
+          <p>Shopping app with modern UX</p>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="images/ff8ed7f76eaa1d202ea439d6bf5d2f0fb3c4c67a.png" alt="Booking Web App UI">
+        <div class="portfolio-text">
+          <h3>Booking Web App UI</h3>
+          <p>Reservation system interface</p>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="images/61d5a4f83aaa50af285be52ac739f6d394540c7c.png" alt="Hospital Website UI">
+        <div class="portfolio-text">
+          <h3>Hospital Website UI</h3>
+          <p>Healthcare platform design</p>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="images/7474a789a137c511ade97bcd7cfdec50c5a8aa46.png" alt="Fintech Landing Page">
+        <div class="portfolio-text">
+          <h3>Fintech Landing Page</h3>
+          <p>Financial services website</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="experience" class="experience-section">
+  <div class="container">
+    <h2 class="section-title">Professional Experience</h2>
+    <div class="experience-list">
+      <div class="experience-item">
+        <div class="experience-icon">
+          <img src="images/1_163.svg" alt="Freelance Icon">
+        </div>
+        <div class="experience-details">
+          <h3>Freelance UI/UX Designer | Web Designer</h3>
+          <p class="company-date"><span class="company">Fiverr</span> Jun 2025 – Present</p>
+          <p>Worked with startups to build branding, landing pages and apps; end-to-end UI/UX flow, style guides and prototypes.</p>
+        </div>
+      </div>
+      <div class="experience-item">
+        <div class="experience-icon">
+          <img src="images/1_174.svg" alt="Intern Icon">
+        </div>
+        <div class="experience-details">
+          <h3>UI/UX Designer | Frontend Dev Intern</h3>
+          <p class="company-date"><span class="company">CodeSquad.ai</span> Oct 2024 – Present</p>
+          <p>Designing mobile & web interfaces for SaaS clients; collaborated with product and dev teams; delivered user-centred designs.</p>
+        </div>
+      </div>
+      <div class="experience-item">
+        <div class="experience-icon">
+          <img src="images/1_185.svg" alt="Recruitment Icon">
+        </div>
+        <div class="experience-details">
+          <h3>Recruitment Executive</h3>
+          <p class="company-date"><span class="company">Apex</span> May 2024 – Oct 2024</p>
+          <p>Skilled Recruitment Executive with proven success in sourcing, screening, and hiring top-tier talent efficiently.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="certifications">
+  <div class="container">
+    <h2 class="section-title">Certifications</h2>
+    <div class="certifications-grid">
+      <div class="certification-card">
+        <img src="images/1_200.svg" alt="Adobe XD Icon">
+        <h3>Adobe XD – Graphic Design Specialization</h3>
+      </div>
+      <div class="certification-card">
+        <img src="images/1_210.svg" alt="Figma Icon">
+        <h3>Packt – Figma | Web designing</h3>
+      </div>
+      <div class="certification-card">
+        <img src="images/1_217.svg" alt="MERN Stack Icon">
+        <h3>Packt – Mern Stack Dev</h3>
+      </div>
+      <div class="certification-card">
+        <img src="images/1_224.svg" alt="Microsoft UI/UX Icon">
+        <h3>Microsoft – UI/UX Specialization</h3>
+      </div>
+      <div class="certification-card">
+        <img src="images/1_231.svg" alt="Microsoft Frontend Icon">
+        <h3>Microsoft – Frontend Dev</h3>
+      </div>
+      <div class="certification-card">
+        <img src="images/1_238.svg" alt="Meta React Icon">
+        <h3>Meta – React Course</h3>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="contact" class="contact-section">
+  <div class="container">
+    <h2 class="section-title">Contact me</h2>
+    <p class="section-subtitle">Have a project in mind? Get in touch—always open to discuss new projects</p>
+    <form class="contact-form">
+      <div class="form-row">
+        <input type="text" placeholder="Name">
+        <input type="email" placeholder="Email">
+      </div>
+      <div class="form-row">
+        <input type="tel" placeholder="Phone">
+        <input type="text" placeholder="Subject">
+      </div>
+      <textarea placeholder="Your project details" rows="6"></textarea>
+      <button type="submit" class="btn btn-primary">
+        <img src="images/1_265.svg" alt="Send Icon">
+        Send
+      </button>
+    </form>
+  </div>
+</section>
+<footer class="main-footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="images/6d55111282e19e26058ce7feb6dc06abcc718f38.png" alt="FSK Logo">
+      </div>
+      <nav class="footer-nav">
+        <a href="#hero">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About me</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact me</a>
+      </nav>
+      <div class="footer-contact-details">
+        <div class="contact-item">
+          <img src="images/ea6c30fa7dc04282f1e86609b7cda367f061da31.png" alt="Email Icon">
+          <a href="mailto:faisalkhan544814@gmail.com">faisalkhan544814@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <img src="images/87d4cab3a1370ba39d4331e92491d29a70f56290.png" alt="Phone Icon">
+          <a href="tel:+923154025350">+92 3154025350</a>
+        </div>
+        <div class="contact-item">
+          <img src="images/1af1d4834e44e6275aea272bb02598406554b128.png" alt="LinkedIn Icon">
+          <a href="https://www.linkedin.com/in/faisal-arslan-khan-a3140232a/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+        </div>
+      </div>
+      <hr class="footer-divider">
+      <p class="footer-credit">Designed by: @Faisal Khan | UI/UX Designer</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
